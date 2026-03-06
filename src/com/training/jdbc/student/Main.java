@@ -12,15 +12,14 @@ public class Main {
 
         StudentDAO dao = new StudentDAOImpl();
 
-        Student student1 = new Student("0121R101", "Rahul ", "rahul@mail.com", 20);
-        Student student2 = new Student("0121R102", "Ankit ", "ankit@mail.com", 21);
-        Student student3 = new Student("0121R103", "Priya ", "priya@mail.com", 22);
-
+        Student student1 = new Student("R101","Rahul Sharma","rahul@gmail.com",20);
+        Student student2= new Student("R102","Ankit Verma","ankit@gmail.com",21);
+        Student student3 = new Student("R103","Priya Singh","priya@gmail.com",22);
         dao.save(student1);
         dao.save(student2);
         dao.save(student3);
 
-        Student found = dao.findByRollNumber("0121R101");
+        Student found = dao.findByRollNumber("R101");
         System.out.println(found.getFullName());
 
         student1.setEmail("rahul_new@mail.com");
